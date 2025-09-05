@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE-edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <!-- font Aesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Css Stlye -->
+    <link rel="stylesheet" href="css/moster.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page">
+        <div class="sidebar">
+            <h3>Elzero</h3>
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <i class="fa-regular fa-chart-bar fa-fw"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="active" href="settings.html">
+                        <i class="fa-solid fa-gear fa-fw"></i>
+                        <span>settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="profile.html">
+                        <i class="fa-regular fa-user fa-fw"></i>
+                        <span>Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="projects.html">
+                        <i class="fa-solid fa-diagram-project fa-fw"></i>
+                        <span>Projects</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="courses.html">
+                        <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                        <span>Courses</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="friends.html">
+                        <i class="fa-regular fa-circle-user fa-fw"></i>
+                        <span>Friends</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="files.html">
+                        <i class="fa-regular fa-file fa-fw"></i>
+                        <span>Files</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="plans.html">
+                        <i class="fa-regular fa-credit-card fa-fw"></i>
+                        <span>Plans</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="content">
+            <!-- Start Content Head -->
+            <div class="head">
+                <div class="search">
+                    <input type="search" placeholder="Type A Keyword"/>
+                </div>
+                <div class="icons">
+                    <span class="notification">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                    </span>
+                    <img src="images/avatar.jpg" alt=""/>
+                </div>
+            </div>
+            <!-- End Content Head -->
+            <h1>Settings</h1>
+            <div class="settings-page">
+                <!-- Start Settings Box One -->
+              <div>
+                  <h2>Site Control</h2>
+                  <p>Control The Website If There Is Maintenance</p>
+                  <div class="sett-one">
+                      <div>
+                          <span>Website Control</span>
+                          <p>Open/Close Website And Type The Reason</p>
+                      </div>
+                      <div>
+                        <label>
+                            <input class="toggle-checkbox" type="checkbox" checked/>
+                            <div class="toggle-switch"></div>
+                        </label>
+                      </div>
+                  </div>
+                  <textarea placeholder="Close Message Content" class="close-message"></textarea>
+              </div>
+              <!-- End Settings Box One -->
+              <!-- Start Settings Box Tow -->
+              <div>
+                <h2>General Info</h2>
+                <p>General Information About Your Account</p>
+                <div class="sett-tow">
+                    <label for="first">First Name</label>
+                    <input type="text" placeholder="First Name" id="first" />
+                </div>
+                <div class="sett-tow">
+                    <label for="last">Last Name</label>
+                    <input type="text" placeholder="Last Name" id="last" />
+                </div>
+                <div class="sett-tow">
+                    <label for="email">Email</label>
+                    <input type="email" placeholder="Email" id="email" value="o@nn.sa" disabled class="email"/>
+                    <a href="#" class="change">Change</a>
+                </div>
+                </div>
+            <!-- End Settings Box Tow -->
+            <!-- Start Settings Box Three -->
+            <div>
+                <h2>Site Control</h2>
+                <p>Control The Website If There Is Maintenance</p>
+                <div class="sec-box">
+                    <div>
+                        <span>Password</span>
+                        <p>Last Change On 31/12/2022</p>
+                    </div>
+                    <a href="#" class="button">Change</a>
+                </div>
+
+                <div class="sec-box">
+                    <div>
+                        <span>Tow-Factor Authentication</span>
+                        <p>Enable/Disable The Feature</p>
+                    </div>
+                    <label>
+                        <input class="toggle-checkbox" type="checkbox" checked/>
+                        <div class="toggle-switch"></div>
+                    </label>
+                </div>
+
+                <div class="sec-box">
+                    <div>
+                        <span>Devices</span>
+                        <p>Check The Login Devices List</p>
+                    </div>
+                    <a href="#" class="button">Devices</a>
+                </div>
+            </div>
+            <!-- End Settings Box Three -->
+
+            <!-- Start Settings Box Four -->
+            <div>
+                <h2>Social Info</h2>
+                <p>Social Media Information</p>
+                <div class="social-boxes">
+                    <i class="fa-brands fa-twitter"></i>
+                    <input type="text" placeholder="Twitter Username">
+                </div>
+                <div class="social-boxes">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <input type="text" placeholder="Facebook Username">
+                </div>
+                <div class="social-boxes">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <input type="text" placeholder="Linkedin Username">
+                </div>
+                <div class="social-boxes">
+                    <i class="fa-brands fa-youtube"></i>
+                    <input type="text" placeholder="Youtube Username">
+                </div>
+            </div>
+            <!-- End Settings Box Four -->
+            <!-- Start Settings Box Five -->
+            <div class="widgets-control">
+                <h2>Widgets Control</h2>
+                <p>Show/Hide Widgets</p>
+                <div class="control">
+                    <input type="checkbox" id="one" checked/>
+                    <label for="one">Quick Draft</label>
+                </div>
+                <div class="control">
+                    <input type="checkbox" id="tow" checked/>
+                    <label for="tow">Yearly Targets</label>
+                </div>
+                <div class="control">
+                    <input type="checkbox" id="three"/>
+                    <label for="three">Tickets Statistics</label>
+                </div>
+                <div class="control">
+                    <input type="checkbox" id="four"/>
+                    <label for="four">Latest Name</label>
+                </div>
+                <div class="control">
+                    <input type="checkbox" id="five" checked/>
+                    <label for="five">Latest Tasks</label>
+                </div>
+                <div class="control">
+                    <input type="checkbox" id="six"/>
+                    <label for="six">Top Search Items</label>
+                </div>
+            </div>
+            <!-- End Settings Box Five -->
+            <!-- Start Settings Box Six -->
+            <div class="backup-control">
+                <h2>Backup Manager</h2>
+                <p>Control Backup Time And Location</p>
+                <div class="date">
+                    <input type="radio" name="time" id="daily" checked/>
+                    <label for="daily">Daily</label>
+                </div>
+                <div class="date">
+                    <input type="radio" name="time" id="weekly"/>
+                    <label for="weekly">Weekly</label>
+                </div>
+                <div class="date">
+                    <input type="radio" name="time" id="monthly"/>
+                    <label for="monthly">Monthly</label>
+                </div>
+                <div class="servers">
+                    <input type="radio" name="servers" id="server-one"/>
+                    <div class="server">
+                        <label for="server-one">
+                            <i class="fa-solid fa-server"></i>
+                            Megaman
+                        </label>
+                    </div>
+                    <input type="radio" name="servers" id="server-tow" checked/>
+                    <div class="server">
+                        <label for="server-tow">
+                            <i class="fa-solid fa-server"></i>
+                            Zero
+                        </label>
+                    </div>
+                    <input type="radio" name="servers" id="server-three"/>
+                    <div class="server">
+                        <label for="server-three">
+                            <i class="fa-solid fa-server"></i>
+                            Sigma
+                        </label>
+                    </div>
+                </div>
+                </div>
+            <!-- End Settings Box Six -->
+          </div>
+         </div>
+        </div>
+    </body>
+</html>
